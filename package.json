@@ -1,0 +1,13 @@
+{
+  "name": "ai-reimbursement-audit-system",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "市政设计院 AI 审核报销单系统，可直接本地运行的模块化单体实现。",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test",
+    "reset": "node src/scripts/reset.js"
+  }
+}

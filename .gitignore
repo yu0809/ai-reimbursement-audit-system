@@ -1,0 +1,12 @@
+data/runtime.db
+data/runtime.db-*
+data/uploads/
+data/ocr-temp/
+.cache/
+.venv/
+node_modules/
+.env
+.env.*
+!.env.example
+.DS_Store
+*.log
